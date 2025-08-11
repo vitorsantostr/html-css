@@ -1,0 +1,24 @@
+@charset "UTF -8";
+ body {  background-color: rgb(19, 32, 37);
+
+        }
+        .conteudo {
+            text-align: center; padding: 20px;
+            
+        }
+        
+        h1 {
+        color: white;
+        margin: bottom 10px;;
+        border: solid;  
+        border-radius: 10px;
+        background-color:rgb(27, 51, 51);
+        text-align: center; padding: 20px;
+        }
+        img{
+            border: solid 5px   ;color: darkslategrey;
+            border-radius: 20px;
+        }
+        .seta{
+            font-size: 40px;
+        }
